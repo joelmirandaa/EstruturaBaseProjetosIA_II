@@ -1,0 +1,12 @@
+# Quem precisa aprovar mudanças em cada parte do código.
+# A última regra que casar com o arquivo vence.
+# Formato: <padrão>  @usuario-ou-@org/time
+
+*                       @org/time-dev
+
+/docs/                  @org/time-dev @tech-lead
+/agents/                @tech-lead
+/.github/               @tech-lead
+/src/modules/pagamentos/  @tech-lead @org/time-seguranca
+/src/config/            @tech-lead
+*.sql                   @org/time-dados
