@@ -1,4 +1,4 @@
-# Assets — Arquivos Visuais do Projeto
+# Assets: Arquivos Visuais do Projeto
 
 Arquivos visuais oficiais do projeto: logo, imagens, ícones, fontes e referências. São a **fonte original**. O código usa cópias otimizadas em `public/`, `static/` ou `src/assets/`, conforme a stack.
 
@@ -14,6 +14,14 @@ As regras de uso (cores, onde aplicar a logo, estilo de imagem) estão no [guia 
 | [imagens/](imagens/) | Fotos, banners, ilustrações e imagens de fundo | WebP/AVIF para uso, JPG/PNG como original |
 | [fontes/](fontes/) | Arquivos de fontes locais e a licença de cada uma | WOFF2 |
 | [mockups/](mockups/) | Prints, wireframes e referências visuais das telas | PNG, PDF, link do Figma |
+
+## Fluxo de criação
+
+1. Coloque apenas a logo original em `logo/`, em SVG ou PNG com fundo transparente e no mínimo 1024 px.
+2. Peça ao agente de IA para gerar o favicon e os ícones. Ele segue a seção "Geração de favicon e ícones" de [agents/design.md](../../agents/design.md).
+3. O agente gera os arquivos de `favicon/` e a imagem `imagens/og-image.png`, registra tudo no inventário abaixo e entrega o trecho de HTML para a aplicação.
+
+Os demais arquivos (imagens, ícones próprios, fontes e mockups) são adicionados conforme o projeto evolui.
 
 ## Padrão de nomes
 
@@ -40,4 +48,4 @@ favicon-512.png
 
 | Arquivo | Descrição | Origem / autor | Licença |
 | --- | --- | --- | --- |
-| `logo/logo-horizontal-colorida.svg` | Logo principal | [preencher] | Própria |
+| `logo/logo-horizontal-colorida.svg` | Logo principal | [PREENCHER] | Própria |

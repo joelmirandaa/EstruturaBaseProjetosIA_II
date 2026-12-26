@@ -1,4 +1,4 @@
-# Agente de Design — Implementação de Interfaces
+# Agente de Design: Implementação de Interfaces
 
 A especificação visual oficial do projeto está em [docs/design/guia-de-design.md](../docs/design/guia-de-design.md). Este agente segue esse guia ao criar ou alterar qualquer interface.
 
@@ -45,5 +45,52 @@ Em caso de informação não preenchida no guia, utilize uma solução coerente 
 - [ ] Imagens otimizadas.
 - [ ] Consistência visual entre páginas.
 - [ ] Compatibilidade com as tecnologias do projeto.
+
+## 4. Geração de favicon e ícones
+
+O usuário fornece apenas a logo original em `docs/assets/logo/`. O agente gera os demais arquivos.
+
+**Entrada esperada:** logo em SVG ou PNG com fundo transparente e no mínimo 1024 px no maior lado.
+
+**Antes de gerar:**
+
+1. Verifique se a logo contém texto ou detalhes que ficam ilegíveis em 16 px. Nesse caso, pergunte ao usuário se existe uma versão apenas com o símbolo ou se pode ser usado um recorte do símbolo.
+2. Verifique as ferramentas disponíveis no ambiente (ImageMagick, Inkscape, `sharp`, `rsvg-convert`). Não instale dependências no projeto para isso. Se nenhuma estiver disponível, informe o usuário e indique o comando de instalação.
+
+**Arquivos gerados em `docs/assets/favicon/`:**
+
+| Arquivo | Tamanho | Uso |
+| --- | --- | --- |
+| `favicon.ico` | 16, 32 e 48 px no mesmo arquivo | Navegadores |
+| `favicon.svg` | vetorial | Navegadores modernos |
+| `favicon-16x16.png` | 16 px | Aba do navegador |
+| `favicon-32x32.png` | 32 px | Aba do navegador |
+| `apple-touch-icon.png` | 180 px, fundo sólido | iPhone e iPad |
+| `android-chrome-192x192.png` | 192 px | Android e PWA |
+| `android-chrome-512x512.png` | 512 px | Android e PWA |
+| `maskable-512x512.png` | 512 px, símbolo dentro da área segura de 80% | Ícone adaptável do Android |
+| `site.webmanifest` | - | Nome, cores e ícones do app |
+
+**Arquivos gerados em `docs/assets/imagens/`:**
+
+| Arquivo | Tamanho | Uso |
+| --- | --- | --- |
+| `og-image.png` | 1200 x 630 px | Pré-visualização de links em redes sociais |
+
+**Regras:**
+
+- Não altere cores, proporções ou elementos da logo. Apenas redimensione, centralize e ajuste o fundo quando o formato exigir.
+- Use as cores do guia de design no `site.webmanifest` (`theme_color` e `background_color`). Se o guia estiver pendente, pergunte ao usuário.
+- Copie os arquivos para a pasta pública da aplicação (`public/`, `static/` ou equivalente) somente quando o projeto já tiver essa pasta.
+- Registre todos os arquivos gerados no inventário de `docs/assets/README.md`.
+- Entregue ao usuário o trecho de HTML para o `<head>`:
+
+```html
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="/og-image.png">
+```
 
 **Resultado esperado:** uma interface consistente, organizada, responsiva e fiel à identidade visual definida para o projeto.
