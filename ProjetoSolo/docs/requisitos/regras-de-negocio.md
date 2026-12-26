@@ -13,7 +13,7 @@ Políticas, restrições e cálculos que vêm **do negócio**, não da tecnologi
 
 ---
 
-## RN-001 — E-mail único por usuário
+## RN-001: E-mail único por usuário
 
 - **Descrição:** Cada e-mail só pode estar associado a uma conta.
 - **Origem:** [quem definiu a regra]
@@ -27,7 +27,7 @@ Políticas, restrições e cálculos que vêm **do negócio**, não da tecnologi
 
 <!-- Copie para cada nova regra
 
-## RN-000 — Nome
+## RN-000: Nome
 
 - **Descrição:**
 - **Origem:**

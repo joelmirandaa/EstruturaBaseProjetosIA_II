@@ -1,6 +1,6 @@
 # Requisitos Funcionais (RF)
 
-Descrevem **o que** o sistema deve fazer. Cada requisito tem um ID estável — nunca reutilize um ID removido.
+Descrevem **o que** o sistema deve fazer. Cada requisito tem um ID estável: nunca reutilize um ID removido.
 
 **Prioridade (MoSCoW):** Must (obrigatório) · Should (importante) · Could (desejável) · Won't (fora do escopo agora)
 **Status:** Proposto · Aprovado · Em desenvolvimento · Concluído · Descartado
@@ -14,7 +14,7 @@ Descrevem **o que** o sistema deve fazer. Cada requisito tem um ID estável — 
 
 ---
 
-## RF-001 — Cadastro de usuário
+## RF-001: Cadastro de usuário
 
 - **Descrição:** O sistema deve permitir que um visitante crie uma conta informando nome, e-mail e senha.
 - **Ator(es):** Visitante
@@ -36,7 +36,7 @@ Descrevem **o que** o sistema deve fazer. Cada requisito tem um ID estável — 
 
 <!-- Copie o bloco abaixo para cada novo requisito
 
-## RF-000 — Nome
+## RF-000: Nome
 
 - **Descrição:** O sistema deve ...
 - **Ator(es):**

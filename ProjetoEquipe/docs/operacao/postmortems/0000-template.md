@@ -1,4 +1,4 @@
-# Postmortem — [Título] (AAAA-MM-DD)
+# Postmortem: [Título] (AAAA-MM-DD)
 
 > Sem culpados: o foco é no processo e no sistema, não nas pessoas.
 

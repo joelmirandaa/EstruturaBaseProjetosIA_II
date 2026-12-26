@@ -21,9 +21,9 @@ flowchart LR
 | Testes de integração | PR | `<test:integration>` | Sim |
 | Auditoria de dependências | PR | `<audit>` | Sim (alto/crítico) |
 | Build | PR | `<build>` | Sim |
-| Deploy staging | merge em `develop` | automático | — |
+| Deploy staging | merge em `develop` | automático | - |
 | E2E | após deploy em staging | `<test:e2e>` | Bloqueia release |
-| Deploy produção | tag `vX.Y.Z` em `main` | automático/manual com aprovação | — |
+| Deploy produção | tag `vX.Y.Z` em `main` | automático/manual com aprovação | - |
 
 ## Segredos do pipeline
 

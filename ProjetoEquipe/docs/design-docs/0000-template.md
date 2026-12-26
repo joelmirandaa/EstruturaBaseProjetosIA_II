@@ -1,4 +1,4 @@
-# Design Doc / RFC — [Título]
+# Design Doc / RFC: [Título]
 
 | Campo | Valor |
 | --- | --- |

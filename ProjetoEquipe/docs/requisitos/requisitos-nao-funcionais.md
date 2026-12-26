@@ -11,7 +11,7 @@ Descrevem **como** o sistema deve se comportar: qualidade, restrições técnica
 | RNF-003 | Segurança | Senhas armazenadas com hash forte | bcrypt/argon2 |
 | RNF-004 | Segurança | Comunicação criptografada | HTTPS/TLS 1.2+ obrigatório |
 | RNF-005 | Disponibilidade | Uptime mensal | ≥ 99,5% |
-| RNF-006 | Escalabilidade | Usuários simultâneos | [definir] sem degradação |
+| RNF-006 | Escalabilidade | Usuários simultâneos | [PREENCHER] sem degradação |
 | RNF-007 | Usabilidade | Responsivo | Celular, tablet e desktop |
 | RNF-008 | Acessibilidade | Padrão de acessibilidade | WCAG 2.1 AA |
 | RNF-009 | Compatibilidade | Navegadores | 2 últimas versões de Chrome, Safari, Firefox, Edge |
@@ -24,7 +24,7 @@ Descrevem **como** o sistema deve se comportar: qualidade, restrições técnica
 
 <!-- Use este bloco quando o requisito precisar de mais contexto
 
-### RNF-000 — Nome
+### RNF-000: Nome
 - **Categoria:**
 - **Descrição:**
 - **Métrica / meta:**

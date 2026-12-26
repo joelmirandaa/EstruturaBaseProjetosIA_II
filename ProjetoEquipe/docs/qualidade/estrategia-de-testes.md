@@ -8,7 +8,7 @@
 | Integração | API + banco, integrações externas mockadas | Supertest / Testcontainers | `tests/integration` | CI |
 | E2E | Fluxos críticos do usuário no navegador | Playwright / Cypress | `tests/e2e` | CI (develop/main) |
 | Performance | Carga e estresse | k6 / Artillery | `tests/performance` | antes de releases |
-| Segurança | Dependências, SAST | npm audit, Semgrep, Dependabot | — | CI |
+| Segurança | Dependências, SAST | npm audit, Semgrep, Dependabot | - | CI |
 
 ## Metas de cobertura
 

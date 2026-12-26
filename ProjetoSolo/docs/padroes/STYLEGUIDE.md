@@ -107,6 +107,7 @@ tests/
 
 ## 7. Documentação no código
 
+- Todo texto (documentação, comentários, commits e mensagens) segue [agents/redacao.md](../../agents/redacao.md): linguagem formal e objetiva, sem emojis e sem travessões.
 
 - Funções públicas e APIs documentadas com docstring (JSDoc, TSDoc, PHPDoc, Javadoc, docstring Python).
 - Trechos não óbvios ganham um comentário curto explicando a decisão.

@@ -2,7 +2,7 @@
 
 Diagramas no modelo [C4](https://c4model.com/), escritos como código (Mermaid) para serem versionados e revisados em PR.
 
-## Nível 1 — Contexto
+## Nível 1: Contexto
 
 ```mermaid
 flowchart LR
@@ -12,7 +12,7 @@ flowchart LR
   sistema -->|processa pagamentos| pagamento[(Gateway de pagamento)]
 ```
 
-## Nível 2 — Containers
+## Nível 2: Containers
 
 ```mermaid
 flowchart LR
@@ -24,7 +24,7 @@ flowchart LR
   fila --> worker[Worker]
 ```
 
-## Nível 3 — Componentes
+## Nível 3: Componentes
 
 Detalhe os componentes internos dos containers mais críticos conforme o projeto evoluir.
 

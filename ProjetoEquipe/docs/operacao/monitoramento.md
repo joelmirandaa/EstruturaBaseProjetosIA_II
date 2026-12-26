@@ -15,16 +15,16 @@
 ## Logs
 
 - Formato JSON, com `timestamp`, `nivel`, `mensagem`, `request_id`, `usuario_id` (quando houver).
-- Retenção: [definir] dias.
+- Retenção: [PREENCHER] dias.
 - Sem dados sensíveis (ver STYLEGUIDE).
 
 ## Alertas
 
 | Severidade | Canal | Tempo de resposta |
 | --- | --- | --- |
-| SEV1 — sistema fora | telefone + chat | 15 min |
-| SEV2 — funcionalidade crítica degradada | chat | 1 h |
-| SEV3 — problema sem impacto imediato | ticket | próximo dia útil |
+| SEV1: sistema fora | telefone + chat | 15 min |
+| SEV2: funcionalidade crítica degradada | chat | 1 h |
+| SEV3: problema sem impacto imediato | ticket | próximo dia útil |
 
 Cada alerta aponta para um runbook em [runbooks/](runbooks/).
 

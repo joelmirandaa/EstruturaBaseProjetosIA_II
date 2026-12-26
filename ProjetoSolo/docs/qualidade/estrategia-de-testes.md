@@ -8,7 +8,7 @@
 | Integração | API + banco, integrações externas mockadas | Supertest / Testcontainers | `tests/integration` | antes do push |
 | E2E | Fluxos críticos do usuário no navegador | Playwright / Cypress | `tests/e2e` | antes de publicar |
 | Performance | Carga e estresse | k6 / Artillery | `tests/performance` | antes de publicar |
-| Segurança | Dependências, SAST | npm audit, Semgrep, Dependabot | — | antes do push |
+| Segurança | Dependências, SAST | npm audit, Semgrep, Dependabot | - | antes do push |
 
 ## Metas de cobertura
 

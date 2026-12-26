@@ -9,11 +9,11 @@ Requisitos/regras relacionados: RF-000 · RN-000
 
 ## Tipo de mudança
 
-- [ ] feat — nova funcionalidade
-- [ ] fix — correção de bug
+- [ ] feat: nova funcionalidade
+- [ ] fix: correção de bug
 - [ ] refactor / perf / style
 - [ ] docs / test / chore / ci
-- [ ] ⚠️ Breaking change
+- [ ] Mudança incompatível (breaking change)
 
 ## Como testar
 
@@ -33,4 +33,4 @@ Requisitos/regras relacionados: RF-000 · RN-000
 - [ ] Sem segredos, credenciais ou dados pessoais
 - [ ] Migrações e `.env.example` atualizados (se aplicável)
 - [ ] Documentação e CHANGELOG atualizados (se aplicável)
-- [ ] Feito com ajuda de agente de IA? Revisado por humano
+- [ ] Feito com ajuda de agente de IA: revisado por humano e sem coautor da IA no commit
