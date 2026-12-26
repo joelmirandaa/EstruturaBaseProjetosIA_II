@@ -1,6 +1,15 @@
 # Documentação do Projeto
 
-Índice da documentação técnica. Os documentos de entrada (README, CONTRIBUTING, STYLEGUIDE, SECURITY) ficam na raiz.
+Índice da documentação técnica. O estado de preenchimento de cada arquivo é mantido na seção 3 do [AGENTS.md](../AGENTS.md).
+
+## Padrões
+
+| Documento | Para quê |
+| --- | --- |
+| [Padrão de contribuição](padroes/CONTRIBUTING.md) | Branches, commits e pull requests |
+| [Padrão de código](padroes/STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
+| [Changelog](CHANGELOG.md) | Histórico de versões |
+| [Política de segurança](../.github/SECURITY.md) | Como reportar vulnerabilidades |
 
 ## Antes de programar (planejamento)
 
@@ -35,5 +44,5 @@
 
 ## Auditorias (geradas pelos agentes)
 
-- `auditoria-seguranca.md` — gerado por [agents/auditoria-seguranca.md](../agents/auditoria-seguranca.md)
-- `auditoria-performance.md` — gerado por [agents/otimizacao-performance.md](../agents/otimizacao-performance.md)
+- `auditoria-seguranca.md`: gerado por [agents/auditoria-seguranca.md](../agents/auditoria-seguranca.md)
+- `auditoria-performance.md`: gerado por [agents/otimizacao-performance.md](../agents/otimizacao-performance.md)

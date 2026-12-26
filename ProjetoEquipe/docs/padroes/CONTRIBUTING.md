@@ -6,8 +6,8 @@ Este documento define **como** o código entra no repositório: branches, commit
 
 | Branch          | Origem    | Destino            | Uso                                     |
 | --------------- | --------- | ------------------ | --------------------------------------- |
-| `main`          | —         | —                  | Código em produção. Protegida.          |
-| `develop`       | `main`    | —                  | Integração da próxima versão. Protegida.|
+| `main`          | -         | -                  | Código em produção. Protegida.          |
+| `develop`       | `main`    | -                  | Integração da próxima versão. Protegida.|
 | `feature/*`     | `develop` | `develop`          | Nova funcionalidade.                    |
 | `fix/*`         | `develop` | `develop`          | Correção de bug fora de produção.       |
 | `release/*`     | `develop` | `main` + `develop` | Preparação de versão (só ajustes finais).|
@@ -78,10 +78,10 @@ Mantenha o histórico do Git organizado, com commits específicos e seguindo sem
 
 1. Abra o PR contra `develop` (ou `main` para hotfix).
 2. Título no padrão de commit: `tipo: descrição`.
-3. Preencha o [template de PR](.github/pull_request_template.md) por completo.
+3. Preencha o [template de PR](../../.github/pull_request_template.md) por completo.
 4. PR pequeno: idealmente até **400 linhas** alteradas. Maior que isso, divida.
 5. CI precisa estar verde (lint, testes, build).
-6. Mínimo de **1 aprovação** (2 para áreas críticas — ver [CODEOWNERS](.github/CODEOWNERS)).
+6. Mínimo de **1 aprovação** (2 para áreas críticas: ver [CODEOWNERS](../../.github/CODEOWNERS)).
 7. Merge via **squash** em `develop`; **merge commit** de `release/*` e `hotfix/*` em `main`.
 8. Apague a branch depois do merge.
 
@@ -96,13 +96,13 @@ Mantenha o histórico do Git organizado, com commits específicos e seguindo sem
 - [ ] Mudanças de API/banco têm migração e estão documentadas.
 - [ ] CHANGELOG atualizado (quando aplicável).
 
-Comentários de revisão: use prefixos — `bloqueante:`, `sugestão:`, `dúvida:`, `nit:`.
+Comentários de revisão: use prefixos: `bloqueante:`, `sugestão:`, `dúvida:`, `nit:`.
 
 ## 5. Versionamento e releases
 
 - [SemVer](https://semver.org/lang/pt-BR/): `MAJOR.MINOR.PATCH`.
-- Toda release atualiza o [CHANGELOG.md](CHANGELOG.md) e gera uma tag `vX.Y.Z`.
+- Toda release atualiza o [CHANGELOG.md](../CHANGELOG.md) e gera uma tag `vX.Y.Z`.
 
 ## 6. Contribuição de agentes de IA
 
-Agentes seguem as mesmas regras deste guia, mais as do [AGENTS.md](AGENTS.md). Todo PR feito com ajuda de agente passa por revisão humana.
+Agentes seguem as mesmas regras deste guia, mais as do [AGENTS.md](../../AGENTS.md). Todo PR feito com ajuda de agente passa por revisão humana.

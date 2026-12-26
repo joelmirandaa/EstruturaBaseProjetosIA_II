@@ -41,7 +41,7 @@ Explicação breve (3 a 5 linhas): qual problema o projeto resolve, quem usa e q
 ## Pré-requisitos
 
 - Git
-- Runtime da linguagem (ex.: Node.js `>= 20`) — versão fixada em `.nvmrc` / `.tool-versions`
+- Runtime da linguagem (ex.: Node.js `>= 20`): versão fixada em `.nvmrc` / `.tool-versions`
 - Docker e Docker Compose (para banco e serviços locais)
 
 ## Instalação
@@ -86,16 +86,21 @@ Resumo do fluxo (detalhes em [docs/qualidade/ci-cd.md](docs/qualidade/ci-cd.md))
 
 ```
 .
-├── .github/            # templates de PR/issue, CODEOWNERS, workflows
-├── agents/             # instruções dos agentes de IA (segurança, performance, design, formatação)
-├── docs/               # documentação técnica (requisitos, ADRs, arquitetura, operação, assets)
+├── .claude/            # configuração do Claude Code (sem coautor nos commits)
+├── .github/            # SECURITY, CODEOWNERS, templates de PR e issue
+├── agents/             # agentes de IA: formatação, redação, design, performance, segurança
+├── docs/
+│   ├── padroes/        # CONTRIBUTING (branches e commits) e STYLEGUIDE
+│   ├── requisitos/     # requisitos funcionais, não funcionais e regras de negócio
+│   ├── assets/         # logo, favicon, ícones, imagens, fontes, mockups
+│   ├── ...             # ADRs, arquitetura, API, dados, design, qualidade, operação
+│   └── CHANGELOG.md
 ├── src/                # código-fonte
 ├── tests/              # testes
-├── AGENTS.md           # regras gerais para agentes de IA
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-└── STYLEGUIDE.md
+├── AGENTS.md           # regras e inicialização dos agentes de IA
+├── CLAUDE.md
+├── LICENSE
+└── README.md
 ```
 
 ## Documentação
@@ -104,7 +109,7 @@ O índice de toda a documentação está em [docs/README.md](docs/README.md).
 
 ## Contribuindo
 
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir uma branch ou PR. Padrão de código em [STYLEGUIDE.md](STYLEGUIDE.md).
+Leia o [CONTRIBUTING.md](docs/padroes/CONTRIBUTING.md) antes de abrir uma branch ou PR. Padrão de código em [STYLEGUIDE.md](docs/padroes/STYLEGUIDE.md).
 
 ## Licença
 

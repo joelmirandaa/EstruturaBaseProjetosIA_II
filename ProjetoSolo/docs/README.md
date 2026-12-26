@@ -1,7 +1,12 @@
 # Documentação do Projeto
 
+Índice da documentação técnica. O estado de preenchimento de cada arquivo é mantido na seção 3 do [AGENTS.md](../AGENTS.md).
+
 | Documento | Para quê |
 | --- | --- |
+| [Fluxo de trabalho](padroes/CONTRIBUTING.md) | Branches, commits e checklist antes do push |
+| [Padrão de código](padroes/STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
+| [Changelog](CHANGELOG.md) | Histórico de versões |
 | [Requisitos funcionais](requisitos/requisitos-funcionais.md) | O que o sistema faz (RF-xxx) |
 | [Requisitos não funcionais](requisitos/requisitos-nao-funcionais.md) | Desempenho, segurança, disponibilidade (RNF-xxx) |
 | [Regras de negócio](requisitos/regras-de-negocio.md) | Políticas e restrições do negócio (RN-xxx) |

@@ -61,14 +61,20 @@ A aplicação fica disponível em `http://localhost:3000`.
 
 ```
 .
-├── agents/        # instruções dos agentes de IA
-├── docs/          # requisitos, decisões, arquitetura, design, assets
+├── .claude/       # configuração do Claude Code (sem coautor nos commits)
+├── agents/        # agentes de IA: formatação, redação, design, performance, segurança
+├── docs/
+│   ├── padroes/   # CONTRIBUTING (fluxo e commits) e STYLEGUIDE
+│   ├── requisitos/  # requisitos funcionais, não funcionais e regras de negócio
+│   ├── assets/    # logo, favicon, ícones, imagens, fontes, mockups
+│   ├── ...        # ADRs, arquitetura, API, dados, design, qualidade
+│   └── CHANGELOG.md
 ├── src/           # código-fonte
 ├── tests/         # testes
-├── AGENTS.md      # regras gerais para agentes de IA
-├── CHANGELOG.md
-├── CONTRIBUTING.md  # fluxo de trabalho e padrão de commits
-└── STYLEGUIDE.md
+├── AGENTS.md      # regras e inicialização dos agentes de IA
+├── CLAUDE.md
+├── LICENSE
+└── README.md
 ```
 
 Índice da documentação: [docs/README.md](docs/README.md).
