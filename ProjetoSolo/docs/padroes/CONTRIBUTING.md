@@ -43,6 +43,7 @@ tipo: descrição curta do que foi feito
 - Não inclua arquivos não relacionados ou informações sensíveis.
 - Não descarte alterações existentes.
 - Não faça push sem autorização.
+- Não adicione coautores nem assinaturas de IA (`Co-Authored-By:`, "Generated with Claude Code" e similares), salvo pedido explícito. O autor é sempre o usuário configurado no Git.
 
 **Exemplos**
 
