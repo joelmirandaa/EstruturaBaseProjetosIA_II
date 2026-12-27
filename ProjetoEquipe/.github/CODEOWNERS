@@ -5,7 +5,7 @@
 *                       @org/time-dev
 
 /docs/                  @org/time-dev @tech-lead
-/agents/                @tech-lead
+/.claude/               @tech-lead
 /.github/               @tech-lead
 /src/modules/pagamentos/  @tech-lead @org/time-seguranca
 /src/config/            @tech-lead

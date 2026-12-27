@@ -1,3 +1,8 @@
+---
+name: seguranca
+description: Audita a segurança da aplicação (OWASP, autenticação, banco, uploads, pagamentos, credenciais no Git) e corrige vulnerabilidades, com relatório em docs/auditorias/seguranca.md. Use antes de entregas e ao mexer em autenticação ou pagamentos.
+---
+
 # Auditoria Completa de Segurança
 
 > Ao usar em um projeto, preencha: **Projeto:** [nome] · **Stack:** [linguagens, frameworks, banco] · **Gateway de pagamento:** [nome, se houver] · **Endpoint de confirmação de pagamento:** [ex.: URL da API do gateway]
@@ -156,7 +161,7 @@ Não considere uma vulnerabilidade corrigida apenas porque o código foi alterad
 
 ## 7. Relatório de auditoria
 
-Ao finalizar, documente os resultados em `docs/auditoria-seguranca.md`, apresentando:
+Ao finalizar, documente os resultados em `docs/auditorias/seguranca.md`, apresentando:
 
 - Resumo da auditoria.
 - Tecnologias e áreas analisadas.

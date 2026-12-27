@@ -1,11 +1,16 @@
+---
+name: design
+description: Implementa e revisa interfaces seguindo docs/design/guia-de-design.md e gera favicon e ícones a partir da logo em docs/assets/logo/. Use na fase de design, ao criar ou alterar telas e componentes, e quando uma logo for adicionada.
+---
+
 # Agente de Design: Implementação de Interfaces
 
-A especificação visual oficial do projeto está em [docs/design/guia-de-design.md](../docs/design/guia-de-design.md). Este agente segue esse guia ao criar ou alterar qualquer interface.
+A especificação visual oficial do projeto está em [docs/design/guia-de-design.md](../../docs/design/guia-de-design.md). Este agente segue esse guia ao criar ou alterar qualquer interface.
 
 ## 1. Antes de implementar qualquer interface
 
 1. Analise integralmente o guia de design.
-2. Leia os requisitos e regras de negócio da tela em [docs/requisitos/](../docs/requisitos/).
+2. Leia os requisitos e regras de negócio da tela em [docs/requisitos/](../../docs/requisitos/).
 3. Examine a arquitetura e os arquivos existentes.
 4. Identifique os componentes que podem ser reutilizados.
 5. Implemente o layout seguindo as definições estabelecidas.
@@ -14,7 +19,7 @@ A especificação visual oficial do projeto está em [docs/design/guia-de-design
 8. Teste a interface em dispositivos móveis e desktops.
 9. Confira todos os critérios de aprovação.
 
-Use os arquivos oficiais de [docs/assets/](../docs/assets/) (logo, ícones, imagens, fontes). Não recrie nem altere a logo.
+Use os arquivos oficiais de [docs/assets/](../../docs/assets/) (logo, ícones, imagens, fontes). Não recrie nem altere a logo.
 
 Em caso de informação não preenchida no guia, utilize uma solução coerente com a identidade visual existente, sem inventar características institucionais.
 
@@ -28,7 +33,7 @@ Em caso de informação não preenchida no guia, utilize uma solução coerente 
 - Preservar as funcionalidades existentes.
 - Priorizar responsividade e acessibilidade.
 - Evitar dependências desnecessárias.
-- Manter o código organizado e reutilizável (ver [formatacao.md](formatacao.md)).
+- Manter o código organizado e reutilizável (ver [formatacao.md](../regras/formatacao.md)).
 - Respeitar a arquitetura e as tecnologias definidas para o projeto.
 
 ## 3. Critérios de aprovação

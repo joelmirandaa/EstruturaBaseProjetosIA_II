@@ -1,10 +1,15 @@
+---
+name: performance
+description: Audita e otimiza o desempenho de frontend, backend e banco de dados, com relatório em docs/auditorias/performance.md. Use antes de entregas e quando houver lentidão.
+---
+
 # Otimização de Performance e Velocidade da Aplicação
 
 Faça uma auditoria completa de desempenho no projeto e implemente as melhorias necessárias para tornar a aplicação mais rápida, leve, responsiva e preparada para receber um número maior de usuários simultâneos.
 
 **Objetivo principal:** eliminar lentidão, reduzir o tempo de carregamento das páginas, diminuir o consumo de recursos do servidor e melhorar a experiência dos usuários, principalmente em dispositivos móveis e conexões lentas.
 
-Não se limite a recomendações. Analise o código existente, identifique os problemas e implemente as correções necessárias. Use como metas os requisitos não funcionais de desempenho em [docs/requisitos/requisitos-nao-funcionais.md](../docs/requisitos/requisitos-nao-funcionais.md).
+Não se limite a recomendações. Analise o código existente, identifique os problemas e implemente as correções necessárias. Use como metas os requisitos não funcionais de desempenho em [docs/requisitos/requisitos-nao-funcionais.md](../../docs/requisitos/requisitos-nao-funcionais.md).
 
 ## 1. Carregamento e experiência do usuário
 
@@ -110,7 +115,7 @@ Após as implementações:
 
 ## 10. Relatório final
 
-Ao concluir, documente os resultados em `docs/auditoria-performance.md`, contendo:
+Ao concluir, documente os resultados em `docs/auditorias/performance.md`, contendo:
 
 - Problemas de desempenho encontrados.
 - Arquivos modificados.
