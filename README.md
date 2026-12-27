@@ -1,6 +1,6 @@
 # Estrutura Base de Projetos IA
 
-Modelo de repositório para iniciar projetos de software desenvolvidos com agentes de IA, como Claude Code, Codex, Cursor e Copilot. Ele entrega a estrutura de pastas, a documentação e as instruções que conduzem o agente desde a coleta de requisitos até a entrega de um site, sistema web, API ou aplicativo.
+Modelo de repositório para iniciar projetos de software desenvolvidos com agentes de IA, como Claude Code, Codex, Cursor e Copilot. Ele entrega a estrutura de pastas, a documentação e as instruções que conduzem o agente desde a coleta de requisitos até a entrega de um site, sistema web, aplicativo mobile ou API
 
 ## Para que serve
 
