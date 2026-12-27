@@ -1,3 +1,5 @@
+<!-- README do projeto final. Preenchido pelo agente nas fases 1, 2, 3 e 8 do AGENTS.md. -->
+
 # Nome do Projeto
 
 > Uma frase dizendo o que o projeto faz e para quem.
@@ -61,18 +63,13 @@ A aplicação fica disponível em `http://localhost:3000`.
 
 ```
 .
-├── .claude/       # configuração do Claude Code (sem coautor nos commits)
-├── agents/        # agentes de IA: formatação, redação, design, performance, segurança
-├── docs/
-│   ├── padroes/   # CONTRIBUTING (fluxo e commits) e STYLEGUIDE
-│   ├── requisitos/  # requisitos funcionais, não funcionais e regras de negócio
-│   ├── assets/    # logo, favicon, ícones, imagens, fontes, mockups
-│   ├── ...        # ADRs, arquitetura, API, dados, design, qualidade
-│   └── CHANGELOG.md
-├── src/           # código-fonte
-├── tests/         # testes
-├── AGENTS.md      # regras e inicialização dos agentes de IA
-├── CLAUDE.md
+├── .claude/            # configuração dos agentes de IA (CLAUDE.md, regras, subagentes, comandos)
+├── .github/            # fluxo de trabalho e padrão de commits
+├── docs/               # requisitos, ADRs, arquitetura, dados, API, design, assets, plano, qualidade
+├── src/                # código-fonte
+├── tests/              # testes de integração e E2E
+├── AGENTS.md           # instruções e fluxo de criação para agentes de IA
+├── CHANGELOG.md
 ├── LICENSE
 └── README.md
 ```

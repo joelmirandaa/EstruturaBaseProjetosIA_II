@@ -1,3 +1,5 @@
+<!-- README do projeto final. Preenchido pelo agente nas fases 1, 2, 3 e 8 do AGENTS.md. -->
+
 # Nome do Projeto
 
 > Uma frase dizendo o que o projeto faz e para quem.
@@ -86,19 +88,13 @@ Resumo do fluxo (detalhes em [docs/qualidade/ci-cd.md](docs/qualidade/ci-cd.md))
 
 ```
 .
-├── .claude/            # configuração do Claude Code (sem coautor nos commits)
-├── .github/            # SECURITY, CODEOWNERS, templates de PR e issue
-├── agents/             # agentes de IA: formatação, redação, design, performance, segurança
-├── docs/
-│   ├── padroes/        # CONTRIBUTING (branches e commits) e STYLEGUIDE
-│   ├── requisitos/     # requisitos funcionais, não funcionais e regras de negócio
-│   ├── assets/         # logo, favicon, ícones, imagens, fontes, mockups
-│   ├── ...             # ADRs, arquitetura, API, dados, design, qualidade, operação
-│   └── CHANGELOG.md
+├── .claude/            # configuração dos agentes de IA (CLAUDE.md, regras, subagentes, comandos)
+├── .github/            # contribuição, segurança, CODEOWNERS, templates de PR e issue, CI
+├── docs/               # requisitos, ADRs, arquitetura, dados, API, design, assets, plano, qualidade
 ├── src/                # código-fonte
-├── tests/              # testes
-├── AGENTS.md           # regras e inicialização dos agentes de IA
-├── CLAUDE.md
+├── tests/              # testes de integração e E2E
+├── AGENTS.md           # instruções e fluxo de criação para agentes de IA
+├── CHANGELOG.md
 ├── LICENSE
 └── README.md
 ```
@@ -109,7 +105,7 @@ O índice de toda a documentação está em [docs/README.md](docs/README.md).
 
 ## Contribuindo
 
-Leia o [CONTRIBUTING.md](docs/padroes/CONTRIBUTING.md) antes de abrir uma branch ou PR. Padrão de código em [STYLEGUIDE.md](docs/padroes/STYLEGUIDE.md).
+Leia o [guia de contribuição](.github/CONTRIBUTING.md) antes de abrir uma branch ou PR. O padrão de código está em [docs/STYLEGUIDE.md](docs/STYLEGUIDE.md).
 
 ## Licença
 
