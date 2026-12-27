@@ -18,7 +18,7 @@ As regras de uso (cores, onde aplicar a logo, estilo de imagem) estão no [guia 
 ## Fluxo de criação
 
 1. Coloque apenas a logo original em `logo/`, em SVG ou PNG com fundo transparente e no mínimo 1024 px.
-2. Peça ao agente de IA para gerar o favicon e os ícones. Ele segue a seção "Geração de favicon e ícones" de [agents/design.md](../../agents/design.md).
+2. Peça ao agente de IA para gerar o favicon e os ícones. Ele segue a seção "Geração de favicon e ícones" de [.claude/agents/design.md](../../.claude/agents/design.md).
 3. O agente gera os arquivos de `favicon/` e a imagem `imagens/og-image.png`, registra tudo no inventário abaixo e entrega o trecho de HTML para a aplicação.
 
 Os demais arquivos (imagens, ícones próprios, fontes e mockups) são adicionados conforme o projeto evolui.

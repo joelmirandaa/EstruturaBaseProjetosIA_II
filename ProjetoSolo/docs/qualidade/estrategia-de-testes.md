@@ -5,7 +5,7 @@
 | Nível | O que cobre | Ferramenta (ex.) | Onde fica | Quando roda |
 | --- | --- | --- | --- | --- |
 | Unitário | Funções, services, regras de negócio isoladas | Vitest / Jest / Pytest / PHPUnit / JUnit | ao lado do código | pre-commit |
-| Integração | API + banco, integrações externas mockadas | Supertest / Testcontainers | `tests/integration` | antes do push |
+| Integração | API + banco, integrações externas mockadas | Supertest / Testcontainers | `tests/integracao` | antes do push |
 | E2E | Fluxos críticos do usuário no navegador | Playwright / Cypress | `tests/e2e` | antes de publicar |
 | Performance | Carga e estresse | k6 / Artillery | `tests/performance` | antes de publicar |
 | Segurança | Dependências, SAST | npm audit, Semgrep, Dependabot | - | antes do push |

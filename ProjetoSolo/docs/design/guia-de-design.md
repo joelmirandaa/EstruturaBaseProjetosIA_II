@@ -1,6 +1,6 @@
 # Guia de Design e Padrão Visual do Projeto
 
-> Documento de referência para definir a identidade visual, a estrutura das interfaces e os padrões de componentes do projeto. Preencha no início do projeto; o agente de design ([agents/design.md](../../agents/design.md)) segue este documento.
+> Documento de referência para definir a identidade visual, a estrutura das interfaces e os padrões de componentes do projeto. Preencha no início do projeto; o agente de design ([.claude/agents/design.md](../../.claude/agents/design.md)) segue este documento.
 
 ## 1. Identificação do projeto
 

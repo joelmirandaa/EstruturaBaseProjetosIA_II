@@ -1,21 +1,33 @@
 # Documentação do Projeto
 
-Índice da documentação técnica. O estado de preenchimento de cada arquivo é mantido na seção 3 do [AGENTS.md](../AGENTS.md).
+Índice da documentação. A ordem de preenchimento segue as fases do fluxo de criação (seção 4 do [AGENTS.md](../AGENTS.md)), e o estado de cada arquivo fica na seção 3 do mesmo arquivo.
 
-| Documento | Para quê |
+## Padrões
+
+| Documento | Conteúdo |
 | --- | --- |
-| [Fluxo de trabalho](padroes/CONTRIBUTING.md) | Branches, commits e checklist antes do push |
-| [Padrão de código](padroes/STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
-| [Changelog](CHANGELOG.md) | Histórico de versões |
-| [Requisitos funcionais](requisitos/requisitos-funcionais.md) | O que o sistema faz (RF-xxx) |
-| [Requisitos não funcionais](requisitos/requisitos-nao-funcionais.md) | Desempenho, segurança, disponibilidade (RNF-xxx) |
-| [Regras de negócio](requisitos/regras-de-negocio.md) | Políticas e restrições do negócio (RN-xxx) |
-| [ADRs](adr/) | Uma decisão de arquitetura por arquivo |
-| [Arquitetura](arquitetura/README.md) | Diagramas do sistema |
-| [API](api/openapi.yaml) | Contrato OpenAPI |
-| [Modelo de dados](dados/modelo-de-dados.md) | Tabelas e migrations |
-| [Guia de design](design/guia-de-design.md) | Identidade visual e padrão de interface |
-| [Assets](assets/README.md) | Logo, imagens, ícones, fontes e mockups |
-| [Estratégia de testes](qualidade/estrategia-de-testes.md) | O que testar e meta de cobertura |
+| [Contribuição](../.github/CONTRIBUTING.md) | Branches, commits e checklist antes do push |
+| [Padrão de código](STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
+| [Changelog](../CHANGELOG.md) | Histórico de versões |
 
-Relatórios gerados pelos agentes: `auditoria-seguranca.md` e `auditoria-performance.md`.
+## Planejamento (fases 1 a 6)
+
+| Documento | Fase | Conteúdo |
+| --- | --- | --- |
+| [Requisitos funcionais](requisitos/requisitos-funcionais.md) | 1 | O que o sistema faz (RF) |
+| [Regras de negócio](requisitos/regras-de-negocio.md) | 1 | Políticas e restrições do negócio (RN) |
+| [Requisitos não funcionais](requisitos/requisitos-nao-funcionais.md) | 1 | Desempenho, segurança e disponibilidade (RNF) |
+| [ADRs](adr/) | 2 e seguintes | Uma decisão de arquitetura por arquivo, incluindo a stack (ADR-0002) |
+| [Arquitetura](arquitetura/README.md) | 4 | Diagramas de contexto e containers |
+| [Modelo de dados](dados/modelo-de-dados.md) | 4 | Entidades, tabelas e migrations |
+| [API](api/openapi.yaml) | 4 | Contrato OpenAPI |
+| [Guia de design](design/guia-de-design.md) | 5 | Identidade visual e padrão de interface |
+| [Assets](assets/README.md) | 5 | Logo, favicon, ícones, imagens, fontes e mockups |
+| [Plano de implementação](plano/plano-de-implementacao.md) | 6 | Etapas de desenvolvimento e registro de cada etapa |
+
+## Qualidade e entrega (fases 7 e 8)
+
+| Documento | Conteúdo |
+| --- | --- |
+| [Estratégia de testes](qualidade/estrategia-de-testes.md) | Tipos de teste, ferramentas e metas de cobertura |
+| [Auditorias](auditorias/README.md) | Relatórios de segurança e performance gerados pelos agentes |

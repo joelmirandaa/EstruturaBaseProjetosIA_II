@@ -79,17 +79,17 @@ Mantenha o histórico do Git organizado, com commits específicos e seguindo sem
 
 1. Abra o PR contra `develop` (ou `main` para hotfix).
 2. Título no padrão de commit: `tipo: descrição`.
-3. Preencha o [template de PR](../../.github/pull_request_template.md) por completo.
+3. Preencha o [template de PR](pull_request_template.md) por completo.
 4. PR pequeno: idealmente até **400 linhas** alteradas. Maior que isso, divida.
 5. CI precisa estar verde (lint, testes, build).
-6. Mínimo de **1 aprovação** (2 para áreas críticas: ver [CODEOWNERS](../../.github/CODEOWNERS)).
+6. Mínimo de **1 aprovação** (2 para áreas críticas: ver [CODEOWNERS](CODEOWNERS)).
 7. Merge via **squash** em `develop`; **merge commit** de `release/*` e `hotfix/*` em `main`.
 8. Apague a branch depois do merge.
 
 ## 4. Checklist de revisão (para quem revisa)
 
 - [ ] O código faz o que o PR diz e atende aos requisitos/regras de negócio citados.
-- [ ] Segue o [STYLEGUIDE.md](STYLEGUIDE.md).
+- [ ] Segue o [STYLEGUIDE.md](../docs/STYLEGUIDE.md).
 - [ ] Tem testes cobrindo o caminho feliz e os casos de erro.
 - [ ] Não há segredos, credenciais ou dados pessoais no código ou nos logs.
 - [ ] Entradas externas são validadas; consultas são parametrizadas.
@@ -106,4 +106,4 @@ Comentários de revisão: use prefixos: `bloqueante:`, `sugestão:`, `dúvida:`,
 
 ## 6. Contribuição de agentes de IA
 
-Agentes seguem as mesmas regras deste guia, mais as do [AGENTS.md](../../AGENTS.md). Todo PR feito com ajuda de agente passa por revisão humana.
+Agentes seguem as mesmas regras deste guia, mais as do [AGENTS.md](../AGENTS.md). Todo PR feito com ajuda de agente passa por revisão humana.

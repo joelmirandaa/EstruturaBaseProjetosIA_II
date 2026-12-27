@@ -1,48 +1,45 @@
 # Documentação do Projeto
 
-Índice da documentação técnica. O estado de preenchimento de cada arquivo é mantido na seção 3 do [AGENTS.md](../AGENTS.md).
+Índice da documentação. A ordem de preenchimento segue as fases do fluxo de criação (seção 4 do [AGENTS.md](../AGENTS.md)), e o estado de cada arquivo fica na seção 3 do mesmo arquivo.
 
 ## Padrões
 
-| Documento | Para quê |
+| Documento | Conteúdo |
 | --- | --- |
-| [Padrão de contribuição](padroes/CONTRIBUTING.md) | Branches, commits e pull requests |
-| [Padrão de código](padroes/STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
-| [Changelog](CHANGELOG.md) | Histórico de versões |
+| [Contribuição](../.github/CONTRIBUTING.md) | Branches, commits e pull requests |
+| [Padrão de código](STYLEGUIDE.md) | Nomenclatura, formatação, pastas e lint |
+| [Changelog](../CHANGELOG.md) | Histórico de versões |
 | [Política de segurança](../.github/SECURITY.md) | Como reportar vulnerabilidades |
 
-## Antes de programar (planejamento)
+## Planejamento (fases 1 a 6)
 
-| Documento | Para quê |
+| Documento | Fase | Conteúdo |
+| --- | --- | --- |
+| [Requisitos funcionais](requisitos/requisitos-funcionais.md) | 1 | O que o sistema faz (RF) |
+| [Regras de negócio](requisitos/regras-de-negocio.md) | 1 | Políticas e restrições do negócio (RN) |
+| [Requisitos não funcionais](requisitos/requisitos-nao-funcionais.md) | 1 | Desempenho, segurança e disponibilidade (RNF) |
+| [ADRs](adr/) | 2 e seguintes | Uma decisão de arquitetura por arquivo, incluindo a stack (ADR-0002) |
+| [Arquitetura](arquitetura/README.md) | 4 | Diagramas de contexto e containers |
+| [Modelo de dados](dados/modelo-de-dados.md) | 4 | Entidades, tabelas e migrations |
+| [API](api/openapi.yaml) | 4 | Contrato OpenAPI |
+| [Guia de design](design/guia-de-design.md) | 5 | Identidade visual e padrão de interface |
+| [Assets](assets/README.md) | 5 | Logo, favicon, ícones, imagens, fontes e mockups |
+| [Plano de implementação](plano/plano-de-implementacao.md) | 6 | Etapas de desenvolvimento e registro de cada etapa |
+| [RFC](rfc/) | Quando necessário | Proposta técnica revisada pela equipe antes de implementar |
+
+## Qualidade e entrega (fases 7 e 8)
+
+| Documento | Conteúdo |
 | --- | --- |
-| [Requisitos funcionais](requisitos/requisitos-funcionais.md) | O que o sistema faz (RF-xxx) |
-| [Requisitos não funcionais](requisitos/requisitos-nao-funcionais.md) | Como o sistema deve se comportar (RNF-xxx) |
-| [Regras de negócio](requisitos/regras-de-negocio.md) | Políticas e restrições do negócio (RN-xxx) |
-| [Design Docs / RFC](design-docs/) | Proposta técnica antes de implementar |
-| [ADRs](adr/) | Uma decisão de arquitetura por arquivo |
-| [Arquitetura (C4)](arquitetura/README.md) | Diagramas de contexto, containers e componentes |
-| [Especificação de API](api/openapi.yaml) | Contrato OpenAPI (API-first) |
-| [Modelo de dados](dados/modelo-de-dados.md) | Diagrama ER, tabelas, migrations |
-| [Guia de design](design/guia-de-design.md) | Identidade visual e padrão de interface |
-| [Assets](assets/README.md) | Logo, imagens, ícones, fontes e mockups |
+| [Estratégia de testes](qualidade/estrategia-de-testes.md) | Tipos de teste, ferramentas e metas de cobertura |
+| [CI/CD](qualidade/ci-cd.md) | Etapas do pipeline, deploy e rollback |
+| [Guia de migração](qualidade/guia-de-migracao.md) | Atualização entre versões incompatíveis |
+| [Auditorias](auditorias/README.md) | Relatórios de segurança e performance gerados pelos agentes |
 
-## Qualidade e entrega
+## Operação
 
-| Documento | Para quê |
-| --- | --- |
-| [Estratégia de testes](qualidade/estrategia-de-testes.md) | Unitário, integração, E2E e meta de cobertura |
-| [Pipeline CI/CD](qualidade/ci-cd.md) | O que roda em cada etapa |
-| [Guia de migração](qualidade/guia-de-migracao.md) | Como atualizar em breaking changes |
-
-## Operação (depois do deploy)
-
-| Documento | Para quê |
+| Documento | Conteúdo |
 | --- | --- |
 | [Monitoramento](operacao/monitoramento.md) | Métricas, logs e alertas |
-| [Runbooks](operacao/runbooks/) | Passo a passo para incidentes |
-| [Postmortems](operacao/postmortems/) | Análise de falhas sem buscar culpados |
-
-## Auditorias (geradas pelos agentes)
-
-- `auditoria-seguranca.md`: gerado por [agents/auditoria-seguranca.md](../agents/auditoria-seguranca.md)
-- `auditoria-performance.md`: gerado por [agents/otimizacao-performance.md](../agents/otimizacao-performance.md)
+| [Runbooks](operacao/runbooks/) | Procedimentos para incidentes |
+| [Postmortems](operacao/postmortems/) | Análise de falhas, sem busca por culpados |

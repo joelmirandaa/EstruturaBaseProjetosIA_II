@@ -1,6 +1,6 @@
 # Style Guide: Padrões de Código
 
-Define nomenclatura, estrutura de pastas, formatação e regras de lint. Base pública de referência: [Google Style Guides](https://google.github.io/styleguide/) e [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Regras detalhadas de formatação para agentes de IA: [agents/formatacao.md](../../agents/formatacao.md).
+Define nomenclatura, estrutura de pastas, formatação e regras de lint. Base pública de referência: [Google Style Guides](https://google.github.io/styleguide/) e [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Regras detalhadas de formatação para agentes de IA: [.claude/regras/formatacao.md](../.claude/regras/formatacao.md).
 
 ## 1. Princípios
 
@@ -45,7 +45,7 @@ Define nomenclatura, estrutura de pastas, formatação e regras de lint. Base p�
 - Limite de linha: **~120 caracteres** (respeitando a convenção da linguagem).
 - Nunca misture tabs e espaços no mesmo arquivo (exceto `Makefile`).
 - Arquivos terminam com uma linha em branco; sem espaços sobrando no fim da linha.
-- Codificação UTF-8, fim de linha LF. Tudo isso está em [.editorconfig](../../.editorconfig).
+- Codificação UTF-8, fim de linha LF. Tudo isso está em [.editorconfig](../.editorconfig).
 
 **SQL**
 
@@ -77,7 +77,7 @@ src/
 ├── shared/          # utilitários, erros, middlewares compartilhados
 └── main.*           # ponto de entrada
 tests/
-├── integration/
+├── integracao/
 └── e2e/
 ```
 
@@ -95,7 +95,7 @@ tests/
 | CSS             | Stylelint               | Prettier             |
 
 - O lint roda no pre-commit (ex.: Husky + lint-staged / pre-commit) e no CI.
-- Build com erro de lint não é mergeado.
+- Código com erro de lint não vai para a `main`.
 - Desabilitar regra pontualmente exige comentário com justificativa.
 
 ## 6. Tratamento de erros e logs
@@ -107,7 +107,7 @@ tests/
 
 ## 7. Documentação no código
 
-- Todo texto (documentação, comentários, commits e mensagens) segue [agents/redacao.md](../../agents/redacao.md): linguagem formal e objetiva, sem emojis e sem travessões.
+- Todo texto (documentação, comentários, commits e mensagens) segue [.claude/regras/redacao.md](../.claude/regras/redacao.md): linguagem formal e objetiva, sem emojis e sem travessões.
 
 - Funções públicas e APIs documentadas com docstring (JSDoc, TSDoc, PHPDoc, Javadoc, docstring Python).
 - Trechos não óbvios ganham um comentário curto explicando a decisão.

@@ -21,5 +21,5 @@
 - Segredos apenas em variáveis de ambiente / cofre de segredos; nunca no repositório.
 - Dependências verificadas no CI (ex.: `npm audit`, Dependabot, `pip-audit`, `composer audit`).
 - Validação de entradas e autorização sempre no backend.
-- Auditorias periódicas seguindo [agents/auditoria-seguranca.md](../agents/auditoria-seguranca.md); relatório em `docs/auditoria-seguranca.md`.
+- Auditorias periódicas seguindo [.claude/agents/seguranca.md](../.claude/agents/seguranca.md); relatório em `docs/auditorias/seguranca.md`.
 - Credencial vazada (inclusive no histórico do Git) é **rotacionada**, não apenas removida.
